@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human-staging/L4H-20261230-155054-C51C-StagingTemplate177AddingZero",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719",
+      "source": {
+        "revision": "e6a8664e9d7b1fd6e05a8bd761a3469769a6c078",
+        "path": "README.md",
+        "sha256": "910a4bc493dc26358ac8df13900046092e9f3f1c4e502b5027ea108bae1a2199",
+        "authors": [
+          "Lean4Human publishing guide contributors"
+        ],
+        "locator": "Publishing guide, Adding zero to a natural number",
+        "prior_credit": "The statement is the standard right identity for natural-number addition. This staging test makes no new proof or research claim."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every natural number n, n + 0 = n.",
+          "title": "Staging template 177 verification sample for adding zero to a natural number",
+          "value": "The equation checks that the new template preserves a known proposition from creation through admission and publication."
+        },
+        "zh": {
+          "statement": "任意自然数 n 都满足 n + 0 = n。",
+          "title": "预发布模板 177 验收样例 自然数加零",
+          "value": "用已知等式核对新模板从创建到准入和发布的流程。"
+        }
+      }
+    }
+  }
 }
