@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For every natural number n, n + 0 = n.",
+      "id": "scope",
+      "lean_fragment": "∀ n : Nat, n + 0 = n",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-e6a8664e9d7b1fd6e05a8bd761a3469769a6c078",
+  "reading": {
+    "en": {
+      "contribution": "Records whether the candidate preserves this fixed proposition through admission, proof receipt and publishing.",
+      "credit": "The Lean4Human publishing guide contributors supplied the example. Lean's Nat.add_zero is the standard right identity.",
+      "motivation": "Use the official arithmetic example to isolate staging template behavior.",
+      "statement": "For every natural number n, n + 0 = n.",
+      "title": "Staging template 177 verification sample for adding zero to a natural number"
+    },
+    "zh": {
+      "contribution": "核对候选模板能否保留固定命题并交付准入、证明回执和页面。",
+      "credit": "样例来自 Lean4Human 发布指南，Lean 标准库的 Nat.add_zero 给出对应加法右单位元等式。",
+      "motivation": "用发布指南的基础算术样例单独核对预发布模板行为。",
+      "statement": "任意自然数 n 都满足 n + 0 = n。",
+      "title": "预发布模板 177 验收样例 自然数加零"
+    }
+  },
+  "repository": "lean4human-staging/L4H-20261230-155054-C51C-StagingTemplate177AddingZero",
+  "review_scope": {
+    "boundary_cases": "At n = 0 the equation reads 0 + 0 = 0, and the universal quantifier also includes every positive successor.",
+    "correspondence": {
+      "conclusion": "The natural number obtained by adding zero to the right of n equals the original n.",
+      "correspondence": "The single Lean binder covers every natural number. The equality retains the source operand order with zero as the right summand and n on the right side of equality.",
+      "definitions": "The Lean type Nat represents natural numbers. Addition and the numeral zero refer to the standard Nat operations.",
+      "hypotheses": "The source quantifies over all natural numbers and imposes no additional hypothesis.",
+      "reviewer": "site-review-Z4INRmhLtE3khDeoYjiYf1OPDIOTqTTXqmNnwCb51jE",
+      "scope": "Only the official publishing guide's standard right-identity example is in scope. The fixture validates the staging template and claims neither discovery nor priority.",
+      "source_statement": "For every natural number n, n + 0 = n."
+    },
+    "dependencies": "The target only needs Nat, ordinary addition, zero and equality. Nat.add_zero is the known matching library result.",
+    "domains": "The domain is Nat, including zero and all successors. No integer or real extension is asserted.",
+    "nonvacuity": "Witness the nonempty domain by n = 0 and n = 1. No assumptions can exclude either example.",
+    "preparer": "site-publication-e6a8664e9d7b1fd6e05a8bd761a3469769a6c078",
+    "reviewer": "site-review-Z4INRmhLtE3khDeoYjiYf1OPDIOTqTTXqmNnwCb51jE",
+    "source_sha256": "910a4bc493dc26358ac8df13900046092e9f3f1c4e502b5027ea108bae1a2199",
+    "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Lean4Human publishing guide contributors"
+    ],
+    "locator": "Publishing guide, Adding zero to a natural number",
+    "path": "README.md",
+    "prior_credit": "The statement is the standard right identity for natural-number addition. This staging test makes no new proof or research claim.",
+    "revision": "e6a8664e9d7b1fd6e05a8bd761a3469769a6c078",
+    "sha256": "910a4bc493dc26358ac8df13900046092e9f3f1c4e502b5027ea108bae1a2199"
+  },
+  "source_digest": "910a4bc493dc26358ac8df13900046092e9f3f1c4e502b5027ea108bae1a2199",
+  "sources": {
+    "README.md": {
+      "sha256": "910a4bc493dc26358ac8df13900046092e9f3f1c4e502b5027ea108bae1a2199"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∀ n : Nat, n + 0 = n\n)\n",
+    "state": "preparing",
+    "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
+  },
+  "target_id": "proposition"
+}
