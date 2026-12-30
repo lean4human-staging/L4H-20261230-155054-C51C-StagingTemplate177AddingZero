@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At n = 0 the equation reads 0 + 0 = 0, and the universal quantifier also includes every positive successor.",
+      "clause": "scope",
+      "conclusion": "The natural number obtained by adding zero to the right of n equals the original n.",
+      "definitions": "The Lean type Nat represents natural numbers. Addition and the numeral zero refer to the standard Nat operations.",
+      "dependencies": "The target only needs Nat, ordinary addition, zero and equality. Nat.add_zero is the known matching library result.",
+      "hypotheses": "The source quantifies over all natural numbers and imposes no additional hypothesis.",
+      "nonvacuity": "Witness the nonempty domain by n = 0 and n = 1. No assumptions can exclude either example.",
+      "quantifiers": "A single universal binder ranges over all n of type Nat, with no existential or restricted-domain condition.",
+      "scope_and_credit": "Only the official publishing guide's standard right-identity example is in scope. The fixture validates the staging template and claims neither discovery nor priority.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "835edd24ffd4699f19e1fadfcc147d23694e60d423d9d92c7e163dba8ee130bf",
+  "repository": "lean4human-staging/L4H-20261230-155054-C51C-StagingTemplate177AddingZero",
+  "reviewer_operation": "site-review-Z4INRmhLtE3khDeoYjiYf1OPDIOTqTTXqmNnwCb51jE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The published guide gives exactly one equation over all natural numbers. The frozen target keeps the complete domain, addition with zero in the right operand, equality to the original n, and the lack of further assumptions. The single audited clause accounts for the complete source statement and includes n = 0.",
+  "source_digest": "910a4bc493dc26358ac8df13900046092e9f3f1c4e502b5027ea108bae1a2199",
+  "target_id": "proposition"
+}
